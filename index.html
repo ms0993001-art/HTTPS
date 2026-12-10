@@ -397,9 +397,9 @@ $('sendNote').onclick = async () => {
 };
 $('skip').onclick = () => go(1);
 send({
-  type: 'زياره',
-  device: /Mobi|Android|iphone/i.test(nevigator.userAgent)? 'موبايل' : 'كمبيوتر',
-  browser: nevigator .userAgent
+  type: 'زيارة',
+  device: /Mobi|Android|iPhone/i.test(navigator.userAgent) ? 'موبايل' : 'كمبيوتر',
+  browser: navigator.userAgent
 });
 tick();
 setInterval(tick, 1000);
